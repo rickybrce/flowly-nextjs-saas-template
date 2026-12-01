@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "title": "Flowly — AI assistant that automates your busywork",
+    "description": "Flowly connects your tools and uses AI to answer e-mails, sort documents and update your CRM automatically. Start free, no credit card needed."
+  },
+  "general": {
+    "companyName": "Flowly",
+    "companyTagline": "AI workflows",
+    "open": "Open menu",
+    "close": "Close menu",
+    "backToTop": "Back to top",
+    "colorPicker": "Pick a color",
+    "copyright": "Flowly Ltd. All rights reserved."
+  },
+  "nav": [
+    { "title": "Features", "id": "features" },
+    { "title": "How it works", "id": "how-it-works" },
+    { "title": "Pricing", "id": "pricing" },
+    { "title": "Customers", "id": "customers" },
+    { "title": "FAQ", "id": "faq" }
+  ],
+  "cta": { "title": "Start free", "url": "#pricing" },
+  "hero": {
+    "badge": "New: AI agents for your inbox",
+    "titleStart": "Automate the busywork.",
+    "titleHighlight": "Keep the good work.",
+    "description": "Flowly connects the tools you already use and lets AI handle the repetitive tasks: replying to e-mails, sorting documents, updating your CRM and preparing reports.",
+    "primaryCta": { "title": "Start free trial", "url": "#pricing" },
+    "secondaryCta": { "title": "See how it works", "url": "#how-it-works" },
+    "note": "14 days free · No credit card · Cancel anytime",
+    "dashboard": {
+      "title": "Today's automations",
+      "saved": "6 h 40 min saved",
+      "items": [
+        { "label": "Replied to 38 customer e-mails", "tool": "Gmail", "status": "Done" },
+        { "label": "Sorted 112 invoices into folders", "tool": "Drive", "status": "Done" },
+        { "label": "Added 17 new leads to the CRM", "tool": "HubSpot", "status": "Done" },
+        { "label": "Weekly sales report", "tool": "Slack", "status": "Running" }
+      ],
+      "chartLabel": "Tasks automated this week",
+      "chart": [32, 45, 38, 60, 72, 66, 90]
+    }
+  },
+  "logos": {
+    "title": "Trusted by 2,400+ teams at",
+    "items": ["Northwind", "Brightline", "Kova", "Lumio", "Atlas & Co", "Peakform"]
+  },
+  "features": {
+    "id": "features",
+    "eyebrow": "Features",
+    "title": "One assistant for every repetitive task",
+    "description": "Describe what you want in plain words. Flowly builds the workflow, runs it and tells you when something needs your attention.",
+    "items": [
+      { "icon": "sparkles", "title": "Write workflows in plain English", "description": "Type \"When an invoice arrives, save it to Drive and tell finance\" and Flowly builds it for you.", "size": "large" },
+      { "icon": "inbox", "title": "Smart inbox", "description": "Drafts replies in your tone and only shows you what needs a human." },
+      { "icon": "document", "title": "Document reading", "description": "Pulls amounts, dates and names from PDFs, invoices and contracts." },
+      { "icon": "chart", "title": "Live reports", "description": "Weekly summaries of sales, support and finance sent to Slack or e-mail." },
+      { "icon": "shield", "title": "Private by design", "description": "EU hosting, encrypted data and no training on your content. GDPR ready." }
+    ]
+  },
+  "how": {
+    "id": "how-it-works",
+    "eyebrow": "How it works",
+    "title": "From idea to running automation in minutes",
+    "steps": [
+      { "title": "Connect your tools", "description": "Sign in to Gmail, Slack, Drive, HubSpot and 120+ other apps with one click." },
+      { "title": "Describe the task", "description": "Tell Flowly what should happen, or pick one of 300 ready templates." },
+      { "title": "Review and launch", "description": "Test on real data, approve the first runs and let Flowly take over." }
+    ],
+    "integrationsTitle": "Works with the tools you already use",
+    "integrations": ["Gmail", "Outlook", "Slack", "Teams", "Google Drive", "Dropbox", "HubSpot", "Salesforce", "Notion", "Trello", "Shopify", "Stripe", "Xero", "Zapier"]
+  },
+  "about": {
+    "eyebrow": "Built by a small team",
+    "title": "We were tired of copy-pasting, so we built Flowly",
+    "paragraphs": [
+      "Flowly started in 2023 when three friends from a design agency counted how many hours a week they spent moving data between tools. The answer was eleven.",
+      "Today 18 people work on Flowly from Rijeka, Zagreb and Berlin, and our customers save an average of 9 hours per person every week."
+    ],
+    "image": "/images/saas/team.jpg",
+    "imageLabel": "Team · 1500×1000",
+    "image2": "/images/saas/office.jpg",
+    "image2Label": "Office · 1200×900",
+    "stats": [
+      { "value": "2,400+", "label": "teams" },
+      { "value": "9 h", "label": "saved per person, weekly" },
+      { "value": "4.8/5", "label": "average rating" }
+    ]
+  },
+  "pricing": {
+    "id": "pricing",
+    "eyebrow": "Pricing",
+    "title": "Simple pricing that grows with you",
+    "description": "Start free. Upgrade when your automations start saving you real time.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyNote": "2 months free",
+    "perMonth": "/ month",
+    "popular": "Most popular",
+    "plans": [
+      {
+        "name": "Starter",
+        "description": "For freelancers trying automation.",
+        "priceMonthly": "€0",
+        "priceYearly": "€0",
+        "button": "Start free",
+        "featured": false,
+        "features": ["3 active workflows", "500 tasks per month", "10 integrations", "Community support"]
+      },
+      {
+        "name": "Team",
+        "description": "For small teams that want their time back.",
+        "priceMonthly": "€29",
+        "priceYearly": "€24",
+        "button": "Start 14-day trial",
+        "featured": true,
+        "features": ["Unlimited workflows", "10,000 tasks per month", "All 120+ integrations", "AI inbox and document reading", "Priority e-mail support"]
+      },
+      {
+        "name": "Business",
+        "description": "For companies with advanced needs.",
+        "priceMonthly": "€79",
+        "priceYearly": "€66",
+        "button": "Talk to sales",
+        "featured": false,
+        "features": ["Everything in Team", "50,000 tasks per month", "SSO and audit log", "Dedicated success manager"]
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "customers",
+    "eyebrow": "Customers",
+    "title": "Teams that stopped doing busywork",
+    "items": [
+      { "quote": "Our support team answers twice as many tickets. Flowly drafts the replies, we just check and send.", "name": "Ana Horvat", "role": "Head of Support, Lumio", "initials": "AH" },
+      { "quote": "Invoices used to take a full day every month. Now they are in the right folder before I open my laptop.", "name": "Marko Jurić", "role": "CFO, Brightline", "initials": "MJ" },
+      { "quote": "The plain-English workflows are magic. Our sales team set up their own automations without IT.", "name": "Sofia Becker", "role": "COO, Atlas & Co", "initials": "SB" }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "eyebrow": "FAQ",
+    "title": "Questions, answered",
+    "items": [
+      { "question": "Do I need to know how to code?", "answer": "No. You describe what you want in plain words or pick a template. Flowly builds the workflow for you." },
+      { "question": "Is my data safe?", "answer": "Your data is encrypted and hosted in the EU. We never use your content to train AI models." },
+      { "question": "What happens after the free trial?", "answer": "You choose a plan or stay on the free Starter plan. We never charge you without asking." },
+      { "question": "Can I cancel anytime?", "answer": "Yes. Cancel in two clicks from your account settings, no questions asked." },
+      { "question": "Which apps does Flowly work with?", "answer": "More than 120 apps, including Gmail, Outlook, Slack, Teams, Google Drive, HubSpot, Salesforce, Notion and Shopify." }
+    ]
+  },
+  "ctaBand": {
+    "title": "Give your team 9 hours back every week",
+    "description": "Start your free 14-day trial today. No credit card needed.",
+    "button": "Start free trial",
+    "secondary": "Book a demo",
+    "secondaryUrl": "#contact"
+  },
+  "contact": {
+    "id": "contact",
+    "title": "Book a 20-minute demo",
+    "description": "See Flowly on your own workflows. We reply within one working day.",
+    "form": {
+      "title": "Request a demo",
+      "name": "Full name",
+      "email": "Work e-mail",
+      "phone": "Phone",
+      "topic": "Team size",
+      "topics": ["Just me", "2–10 people", "11–50 people", "51–200 people", "200+ people"],
+      "message": "What would you like to automate?",
+      "submit": "Request demo",
+      "subject": "Demo request"
+    }
+  },
+  "footer": {
+    "description": "Flowly is an AI assistant that connects your tools and automates repetitive work for small and medium teams.",
+    "productTitle": "Product",
+    "productLinks": ["Features", "Integrations", "Templates", "Pricing", "Changelog"],
+    "companyTitle": "Company",
+    "companyLinks": ["About", "Careers", "Blog", "Privacy", "Terms"],
+    "contactTitle": "Contact",
+    "address": "Ulica Ivana Zajca 10, 51000 Rijeka",
+    "phone": "+385 51 555 210",
+    "email": "hello@example.com",
+    "social": [
+      { "name": "LinkedIn", "href": "#" },
+      { "name": "X", "href": "#" },
+      { "name": "Instagram", "href": "#" }
+    ]
+  }
+}
