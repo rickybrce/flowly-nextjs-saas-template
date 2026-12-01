@@ -20,6 +20,7 @@ import CookiesCont from "@/template-kit/CooliesContainer";
 import { saasPalettes } from "@/template-kit/palettes";
 import ContactForm from "../general/ContactForm";
 import PricingPlans from "./PricingPlans";
+import TemplateCredit from "@/template-kit/TemplateCredit";
 
 // AI / SaaS startup landing page: dark page, glowing gradients, a product dashboard
 // mock-up in the hero instead of a photo, bento feature grid and a billing switch.
@@ -456,7 +457,7 @@ function Footer({ c }: { c: SaasContent }) {
         </div>
       </div>
       <p className="mx-auto max-w-7xl border-t border-white/10 px-6 py-6 text-xs text-white/40 lg:px-8">
-        &copy; {year} {c.general.copyright}
+        &copy; {year} {c.general.copyright}<TemplateCredit />
       </p>
     </footer>
   );
